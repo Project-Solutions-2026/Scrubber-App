@@ -18,11 +18,11 @@ It never goes online. The internet permission was removed from the app on purpos
 
 Promo (53 s):
 
-https://github.com/user-attachments/assets/3f1d7f8c-5465-4e8f-abf4-b0ff2e8ca812
+https://github.com/user-attachments/assets/fd0d1312-618c-486e-82de-cf9f748ba789
 
 Full tutorial for 0.9 (3 min 35 s). It starts with why metadata matters (what your photos, documents and even file names give away), then covers downloading the app, cleaning, checking, blurring, and sharing:
 
-https://github.com/user-attachments/assets/128fc4c9-7c8e-4559-8e3c-f4936ad2d707
+https://github.com/user-attachments/assets/f3c14eab-18ac-46ef-bf9c-5ee980043a5c
 
 ## Contents
 
