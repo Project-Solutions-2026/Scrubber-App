@@ -177,6 +177,8 @@ Please don't attach files that still contain your own metadata. That's what Scru
 
 ## Version history
 
+**A note on this repository:** this repository was started fresh in December 2026 to clean up its history. Older releases are no longer available here, and the newest version includes everything listed below.
+
 ### 0.10 (beta)
 - Minor bug fixes.
 
